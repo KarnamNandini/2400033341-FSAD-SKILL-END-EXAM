@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC 
+    "-//Hibernate/Hibernate Configuration DTD 5.3//EN" 
+    "http://hibernate.org/dtd/hibernate-configuration-5.3.dtd">
+<hibernate-configuration>
+    <session-factory>
+        <!-- Database connection settings -->
+        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+        <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/fsadendexam?useSSL=false&amp;serverTimezone=UTC</property>
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">root</property>
+        
+        <!-- Hibernate dialect -->
+        <property name="hibernate.dialect">org.hibernate.dialect.MySQL8Dialect</property>
+        
+        <!-- Show SQL in console -->
+        <property name="hibernate.show_sql">true</property>
+        
+        <!-- Format SQL output -->
+        <property name="hibernate.format_sql">true</property>
+        
+        <!-- Auto create/update schema -->
+        <property name="hibernate.hbm2ddl.auto">update</property>
+        
+        <!-- JDBC batch size -->
+        <property name="hibernate.jdbc.batch_size">20</property>
+        
+    </session-factory>
+</hibernate-configuration>
